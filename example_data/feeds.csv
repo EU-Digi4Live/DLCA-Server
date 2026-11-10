@@ -1,0 +1,4 @@
+feedId,name,GE_MJ_kgDM,DE_pct,NDF_g_kgDM,CP_g_kgDM,ash_g_kgDM,grain_pct,EF_kgCO2e_kgDM
+grass-silage,Grass silage,18.45255,61.5,584,138,75,0,0.35
+barley,Rolled barley,18.3425,78.9,213,117,29,100,0.5
+red-clover-silage,Red clover silage,16.8995,56.0,505,135,110,0,0.2

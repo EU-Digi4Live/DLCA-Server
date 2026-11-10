@@ -1,0 +1,10 @@
+animalId,gender,birthDate,primaryBreed,rationId
+Bull-1,Male,2021-03-14,HF,ration-RS
+Bull-2,Male,2021-04-24,HF,ration-RS
+Bull-3,Male,2021-05-11,SI,ration-RS
+Bull-4,Male,2021-05-04,HF,ration-RGS
+Bull-5,Male,2021-04-17,HF,ration-RGS
+Bull-6,Male,2021-04-16,SI,ration-RGS
+Bull-7,Male,2021-03-31,HF,ration-GS
+Bull-8,Male,2021-04-05,HF,ration-GS
+Bull-9,Male,2021-04-09,SI,ration-GS
