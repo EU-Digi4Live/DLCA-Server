@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dlcattle"
+version = "0.1.0"
+authors = [
+  { name="Maarit Ryynänen", email="maarit.ryynanen@luke.fi" },
+]
+description = "A package for calculating GHG emissions of live cattle"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
