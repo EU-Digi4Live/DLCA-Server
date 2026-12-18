@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: "Ryynänen"
+  given-names: "Maarit"
+  orcid: "https://orcid.org/0009-0005-4441-260X"
+- family-names: "Pastell"
+  given-names: "Matti"
+  orcid: "https://orcid.org/0000-0002-5810-4801"
+title: "Dynamic LCA service for calculating daily greenhouse gas emissions from individual cattle"
+version: 0.0.2
+date-released: 2026-12-18
+url: "https://github.com/EU-Digi4Live/AAS-Server"
