@@ -1,0 +1,8 @@
+services:
+  dlca-backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - "80:8000"
+    restart: unless-stopped
